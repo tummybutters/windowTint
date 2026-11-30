@@ -64,7 +64,7 @@ for(const page of pages) {
   const filmAssets=body.includes('class="section container project-film"')?'<link rel="stylesheet" href="/assets/media/project-video.css?v=20261115"><script defer src="/assets/media/project-film.js?v=20261115"></script>':'';
   write(destination(page.path).slice(1),shell(page,body,(approved?'<link rel="stylesheet" href="/assets/site/service-design.css"><script defer src="/assets/site/service-design.js"></script>':'')+filmAssets+projectAssets));
 }
-write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+pages.map(p=>`  <url><loc>${origin}${e(p.path)}</loc></url>`).join('\n')+'\n</urlset>\n');
+write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+pages.filter(p=>!p.canonical||p.canonical===p.path).map(p=>`  <url><loc>${origin}${e(p.path)}</loc></url>`).join('\n')+'\n</urlset>\n');
 write('content/build-manifest.json',JSON.stringify(pages.map(p=>({path:p.path,file:destination(p.path),title:p.title,division:p.division,type:p.type})),null,2));
 console.log(`Rendered ${pages.length} pages with shared templates, metadata, navigation and sitemap.`);
 

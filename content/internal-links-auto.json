@@ -899,7 +899,7 @@
     "quoteLabel": "Discuss my tint options",
     "secondary": {
       "label": "Plan a mobile appointment",
-      "href": "/mobile-window-tinting"
+      "href": "/"
     },
     "note": "Linked the page’s specific coverage, preparation or ownership questions to the most relevant existing pages; kept the quote destination unchanged."
   },
@@ -920,7 +920,7 @@
     "quoteLabel": "Discuss my tint options",
     "secondary": {
       "label": "Explore mobile tinting",
-      "href": "/mobile-window-tinting"
+      "href": "/"
     },
     "note": "Linked the page’s specific coverage, preparation or ownership questions to the most relevant existing pages; kept the quote destination unchanged."
   },
@@ -1680,7 +1680,7 @@
     "quoteLabel": "Discuss my tint options",
     "secondary": {
       "label": "Explore mobile installation",
-      "href": "/mobile-window-tinting"
+      "href": "/"
     },
     "note": "Linked the page’s specific coverage, preparation or ownership questions to the most relevant existing pages; kept the quote destination unchanged."
   },

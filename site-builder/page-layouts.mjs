@@ -1,5 +1,5 @@
 import {imageTag} from './media.mjs';
-import {escape as e, brandName, divisions, button, reviews, card, quoteHref, quoteLabel, offer} from './components.mjs';
+import {escape as e, brandName, divisions, button, reviews, card, quoteHref, quoteLabel, offer, hubPath} from './components.mjs';
 import {linkedParagraphs} from './internal-links.mjs';
 import {proofLine,proofStats,questionsSection} from './organic-search.mjs';
 import {photoPicker,photoCards,photoSplice} from './photo-panels.mjs';
@@ -9,7 +9,7 @@ const topic = page => page.title.replace(/\s+(in|across) Orange County$/i,'');
 const specialty=page=>page.path.includes('ceramic-coating')||page.path==='/chrome-delete';
 function crumbs(page) {
   const parent=divisions[page.division];
-  return `<nav class="page-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a>${parent&&parent.path!==page.path?`<span aria-hidden="true">/</span><a href="${parent.path}">${parent.label}</a>`:''}<span aria-hidden="true">/</span><span>${e(page.type==='project'?'Planning guide':page.type==='guide'?'Guide':page.type==='city'?'Service area':topic(page))}</span></nav>`;
+  return `<nav class="page-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a>${parent&&hubPath(parent,page)!=='/'&&parent.path!==page.path?`<span aria-hidden="true">/</span><a href="${parent.path}">${parent.label}</a>`:''}<span aria-hidden="true">/</span><span>${e(page.type==='project'?'Planning guide':page.type==='guide'?'Guide':page.type==='city'?'Service area':topic(page))}</span></nav>`;
 }
 function image(page, className='page-photo') {
   if(!page.image)return '';
