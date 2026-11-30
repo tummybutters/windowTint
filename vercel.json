@@ -2186,6 +2186,42 @@
       "destination": "/generated/guides/bmw-m3-window-tint"
     },
     {
+      "source": "/projects/ferrari-roma-window-tint-coto-de-caza",
+      "destination": "/generated/projects/ferrari-roma-window-tint-coto-de-caza"
+    },
+    {
+      "source": "/projects/mercedes-amg-g63-window-tint-north-tustin",
+      "destination": "/generated/projects/mercedes-amg-g63-window-tint-north-tustin"
+    },
+    {
+      "source": "/projects/tesla-model-y-window-tint-irvine",
+      "destination": "/generated/projects/tesla-model-y-window-tint-irvine"
+    },
+    {
+      "source": "/projects/land-rover-defender-window-tint-newport-beach",
+      "destination": "/generated/projects/land-rover-defender-window-tint-newport-beach"
+    },
+    {
+      "source": "/projects/mercedes-amg-s-class-window-tint-yorba-linda",
+      "destination": "/generated/projects/mercedes-amg-s-class-window-tint-yorba-linda"
+    },
+    {
+      "source": "/projects/honda-civic-type-r-window-tint-irvine",
+      "destination": "/generated/projects/honda-civic-type-r-window-tint-irvine"
+    },
+    {
+      "source": "/projects/audi-rs-q8-window-tint-newport-beach",
+      "destination": "/generated/projects/audi-rs-q8-window-tint-newport-beach"
+    },
+    {
+      "source": "/projects/mercedes-amg-gle-coupe-window-tint-newport-beach",
+      "destination": "/generated/projects/mercedes-amg-gle-coupe-window-tint-newport-beach"
+    },
+    {
+      "source": "/projects/bmw-740i-window-tint-anaheim-hills",
+      "destination": "/generated/projects/bmw-740i-window-tint-anaheim-hills"
+    },
+    {
       "source": "/projects/ferrari-488-window-tint-beverly-hills",
       "destination": "/generated/projects/ferrari-488-window-tint-beverly-hills"
     },

@@ -1060,6 +1060,249 @@
     "file": "/generated/guides/bmw-m3-window-tint.html"
   },
   {
+    "car": "Ferrari Roma",
+    "scope": "Full-car window tint + windshield",
+    "city": "Coto de Caza",
+    "path": "/projects/ferrari-roma-window-tint-coto-de-caza",
+    "title": "Ferrari Roma Window Tint in Coto de Caza",
+    "description": "Full-car window tint + windshield for this Ferrari Roma project in Coto de Caza. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/ferrari-roma-window-tint-coto-de-caza-1-1440.webp",
+        "small": "/gallery/jobs-20261129/ferrari-roma-window-tint-coto-de-caza-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Ferrari Roma — project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/ferrari-roma-window-tint-coto-de-caza-2-1440.webp",
+        "small": "/gallery/jobs-20261129/ferrari-roma-window-tint-coto-de-caza-2-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Ferrari Roma — additional project view"
+      }
+    ],
+    "file": "/generated/projects/ferrari-roma-window-tint-coto-de-caza.html"
+  },
+  {
+    "car": "Mercedes-AMG G63",
+    "scope": "Sides + rear window tint",
+    "city": "North Tustin",
+    "path": "/projects/mercedes-amg-g63-window-tint-north-tustin",
+    "title": "Mercedes-AMG G63 Window Tint in North Tustin",
+    "description": "Sides + rear window tint for this Mercedes-AMG G63 project in North Tustin. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/mercedes-amg-g63-window-tint-north-tustin-1-1440.webp",
+        "small": "/gallery/jobs-20261129/mercedes-amg-g63-window-tint-north-tustin-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Mercedes-AMG G63 — project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/mercedes-amg-g63-window-tint-north-tustin-2-1440.webp",
+        "small": "/gallery/jobs-20261129/mercedes-amg-g63-window-tint-north-tustin-2-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Mercedes-AMG G63 — additional project view"
+      }
+    ],
+    "file": "/generated/projects/mercedes-amg-g63-window-tint-north-tustin.html"
+  },
+  {
+    "car": "Tesla Model Y",
+    "scope": "Front windows + windshield + tinted PPF glass roof",
+    "city": "Irvine",
+    "path": "/projects/tesla-model-y-window-tint-irvine",
+    "title": "Tesla Model Y Window Tint in Irvine",
+    "description": "Front windows + windshield + tinted PPF glass roof for this Tesla Model Y project in Irvine. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/tesla-model-y-window-tint-irvine-1-1440.webp",
+        "small": "/gallery/jobs-20261129/tesla-model-y-window-tint-irvine-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tesla Model Y — project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/tesla-model-y-window-tint-irvine-2-1440.webp",
+        "small": "/gallery/jobs-20261129/tesla-model-y-window-tint-irvine-2-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tesla Model Y — additional project view"
+      }
+    ],
+    "file": "/generated/projects/tesla-model-y-window-tint-irvine.html"
+  },
+  {
+    "car": "Land Rover Defender",
+    "scope": "Full-car window tint + windshield",
+    "city": "Newport Beach",
+    "path": "/projects/land-rover-defender-window-tint-newport-beach",
+    "title": "Land Rover Defender Window Tint in Newport Beach",
+    "description": "Full-car window tint + windshield for this Land Rover Defender project in Newport Beach. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/land-rover-defender-window-tint-newport-beach-1-1440.webp",
+        "small": "/gallery/jobs-20261129/land-rover-defender-window-tint-newport-beach-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Land Rover Defender — project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/land-rover-defender-window-tint-newport-beach-2-1440.webp",
+        "small": "/gallery/jobs-20261129/land-rover-defender-window-tint-newport-beach-2-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Land Rover Defender — additional project view"
+      }
+    ],
+    "file": "/generated/projects/land-rover-defender-window-tint-newport-beach.html"
+  },
+  {
+    "car": "Mercedes-AMG S-Class",
+    "scope": "Full-car window tint + windshield + panoramic roof",
+    "city": "Yorba Linda",
+    "path": "/projects/mercedes-amg-s-class-window-tint-yorba-linda",
+    "title": "Mercedes-AMG S-Class Window Tint in Yorba Linda",
+    "description": "Full-car window tint + windshield + panoramic roof for this Mercedes-AMG S-Class project in Yorba Linda. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/mercedes-amg-s-class-window-tint-yorba-linda-1-1440.webp",
+        "small": "/gallery/jobs-20261129/mercedes-amg-s-class-window-tint-yorba-linda-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Mercedes-AMG S-Class — project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/mercedes-amg-s-class-window-tint-yorba-linda-2-1440.webp",
+        "small": "/gallery/jobs-20261129/mercedes-amg-s-class-window-tint-yorba-linda-2-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Mercedes-AMG S-Class — additional project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/mercedes-amg-s-class-window-tint-yorba-linda-3-1440.webp",
+        "small": "/gallery/jobs-20261129/mercedes-amg-s-class-window-tint-yorba-linda-3-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Mercedes-AMG S-Class — additional project view"
+      }
+    ],
+    "file": "/generated/projects/mercedes-amg-s-class-window-tint-yorba-linda.html"
+  },
+  {
+    "car": "Honda Civic Type R",
+    "scope": "Sides + rear window tint",
+    "city": "Irvine",
+    "path": "/projects/honda-civic-type-r-window-tint-irvine",
+    "title": "Honda Civic Type R Window Tint in Irvine",
+    "description": "Sides + rear window tint for this Honda Civic Type R project in Irvine. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/honda-civic-type-r-window-tint-irvine-1-1440.webp",
+        "small": "/gallery/jobs-20261129/honda-civic-type-r-window-tint-irvine-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Honda Civic Type R — project view"
+      }
+    ],
+    "file": "/generated/projects/honda-civic-type-r-window-tint-irvine.html"
+  },
+  {
+    "car": "Audi RS Q8",
+    "scope": "Sides + rear window tint",
+    "city": "Newport Beach",
+    "path": "/projects/audi-rs-q8-window-tint-newport-beach",
+    "title": "Audi RS Q8 Window Tint in Newport Beach",
+    "description": "Sides + rear window tint for this Audi RS Q8 project in Newport Beach. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/audi-rs-q8-window-tint-newport-beach-1-1440.webp",
+        "small": "/gallery/jobs-20261129/audi-rs-q8-window-tint-newport-beach-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Audi RS Q8 — project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/audi-rs-q8-window-tint-newport-beach-2-1440.webp",
+        "small": "/gallery/jobs-20261129/audi-rs-q8-window-tint-newport-beach-2-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Audi RS Q8 — additional project view"
+      }
+    ],
+    "file": "/generated/projects/audi-rs-q8-window-tint-newport-beach.html"
+  },
+  {
+    "car": "Mercedes-AMG GLE Coupe",
+    "scope": "Sides + rear window tint",
+    "city": "Newport Beach",
+    "path": "/projects/mercedes-amg-gle-coupe-window-tint-newport-beach",
+    "title": "Mercedes-AMG GLE Coupe Window Tint in Newport Beach",
+    "description": "Sides + rear window tint for this Mercedes-AMG GLE Coupe project in Newport Beach. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/mercedes-amg-gle-coupe-window-tint-newport-beach-1-1440.webp",
+        "small": "/gallery/jobs-20261129/mercedes-amg-gle-coupe-window-tint-newport-beach-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Mercedes-AMG GLE Coupe — project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/mercedes-amg-gle-coupe-window-tint-newport-beach-2-1440.webp",
+        "small": "/gallery/jobs-20261129/mercedes-amg-gle-coupe-window-tint-newport-beach-2-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Mercedes-AMG GLE Coupe — additional project view"
+      }
+    ],
+    "file": "/generated/projects/mercedes-amg-gle-coupe-window-tint-newport-beach.html"
+  },
+  {
+    "car": "BMW 740i",
+    "scope": "Full-car window tint + windshield",
+    "city": "Anaheim Hills",
+    "path": "/projects/bmw-740i-window-tint-anaheim-hills",
+    "title": "BMW 740i Window Tint in Anaheim Hills",
+    "description": "Full-car window tint + windshield for this BMW 740i project in Anaheim Hills. See real Obsidian Autoworks project photos and request a quote.",
+    "division": "auto",
+    "type": "project",
+    "images": [
+      {
+        "src": "/gallery/jobs-20261129/bmw-740i-window-tint-anaheim-hills-1-1440.webp",
+        "small": "/gallery/jobs-20261129/bmw-740i-window-tint-anaheim-hills-1-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "BMW 740i — project view"
+      },
+      {
+        "src": "/gallery/jobs-20261129/bmw-740i-window-tint-anaheim-hills-2-1440.webp",
+        "small": "/gallery/jobs-20261129/bmw-740i-window-tint-anaheim-hills-2-640.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "BMW 740i — additional project view"
+      }
+    ],
+    "file": "/generated/projects/bmw-740i-window-tint-anaheim-hills.html"
+  },
+  {
     "car": "Ferrari 488",
     "scope": "Full-car window tint + windshield",
     "city": "Beverly Hills",
