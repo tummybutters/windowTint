@@ -3,7 +3,7 @@
   "business": {
     "name": "Obsidian Autoworks",
     "telephone": "+17146007134",
-    "priceRange": "$200-$1,150",
+    "priceRange": "$$",
     "sameAs": [
       "https://www.instagram.com/obsidianautoworksoc/"
     ],
@@ -111,8 +111,8 @@
     },
     "/tesla-model-3-window-tinting": {
       "metaTitle": "Tesla Model 3 Window Tint Orange County | $950",
-      "description": "Model 3 sides and rear $950, full $1,150, at your home or office. {reviews} five-star reviews. 3M and Avery Dennison film, lifetime manufacturer warranty.",
-      "intro": "Tesla Model 3 ceramic tint costs $950 for the sides and rear, including the rear screen, and $1,150 for the full package, installed at your home or office in Orange County. Request your Model 3 quote, or call or text (714) 600-7134.",
+      "description": "Model 3 sides and rear $950, including the rear screen, at your home or office. {reviews} five-star reviews. 3M and Avery Dennison film, lifetime manufacturer warranty.",
+      "intro": "Tesla Model 3 ceramic tint costs $950 for the sides and rear, including the rear screen, installed at your home or office in Orange County. Request your Model 3 quote, or call or text (714) 600-7134.",
       "proof": true
     },
     "/tesla-model-x-window-tinting": {
